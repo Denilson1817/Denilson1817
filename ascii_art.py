@@ -1,7 +1,8 @@
 """Convierte una foto en arte ASCII fiel para la tarjeta del perfil.
 
 Uso (el retrato actual del perfil):
-    python ascii_art.py Denilson-git.jpg --black 20 --white 200 --gamma 0.45 --local 1.5 --color
+    python ascii_art.py Denilson-git.jpg --cols 57 --crop 0,110,250,400 --black 20 --white 200 \
+        --gamma 0.45 --local 1.5 --color
 
 Escribe ascii.json, que generate.py usa para dibujar la tarjeta. Requiere
 Pillow (pip install pillow) y solo se ejecuta en local: ascii.json se sube
