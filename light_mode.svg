@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" width="985px" height="510px" font-size="16px">
+<style>
+.text {fill: #24292f;}
+.key {fill: #953800;}
+.value {fill: #0a3069;}
+.add {fill: #1a7f37;}
+.del {fill: #cf222e;}
+.cc {fill: #8c959f;}
+text, tspan {white-space: pre;}
+</style>
+<rect width="985px" height="510px" fill="#f6f8fa" rx="15"/>
+<text x="15" y="30" class="text">
+<tspan x="15" y="30"></tspan>
+<tspan x="15" y="50">               !;!|*|||**</tspan>
+<tspan x="15" y="70">            kgHNg$HNNNHgk*;:;</tspan>
+<tspan x="15" y="90">        ;!k&amp;kNW#WNM#MM#MWWN&amp;$*</tspan>
+<tspan x="15" y="110">       ||$NWNgM#%###M#%#####MHk|</tspan>
+<tspan x="15" y="130">      $gM###MWM%@%%%##%@%%%%#H|:</tspan>
+<tspan x="15" y="150">     *&amp;M##MMMMMMNNWWM#@%%%###Mg*</tspan>
+<tspan x="15" y="170">     *&amp;WM##%N****|!|N@@%%#####MN</tspan>
+<tspan x="15" y="190">     *gW##%##W;!k|;!|&amp;gHNNMM##W$</tspan>
+<tspan x="15" y="210">     gWWM##NNH*kk!;;;|k$$!|$;!</tspan>
+<tspan x="15" y="230">      kNN##$!k$&amp;&amp;k;!$NW&amp;k|&amp;!</tspan>
+<tspan x="15" y="250">         ***||*&amp;g$$*H$|!!;|</tspan>
+<tspan x="15" y="270">           .*!,;;:k;!k|||;,.</tspan>
+<tspan x="15" y="290">             .:;!!:,;!||;;$.</tspan>
+<tspan x="15" y="310">               .:;!*kk*|kk.  .</tspan>
+<tspan x="15" y="330">           :   ;!;;!||**|:|,  :</tspan>
+<tspan x="15" y="350">         Wg|kg#@%#WWM#MWW%@@#WkM%</tspan>
+<tspan x="15" y="370">      ##########%%@@@@@@@@@@@@@%%%%%#W%@</tspan>
+<tspan x="15" y="390">  %##%%############%%@@@@@@@@@@@%@@@%%@@</tspan>
+<tspan x="15" y="410">N#@%%%##M##MMM#%%%%%%@@@@@@@@@@@@@@@%@@@</tspan>
+<tspan x="15" y="430">W%@%##MWWWMM#%%%@@%#%@@@@@@@@@@@@@@@%@@@</tspan>
+</text>
+<text x="410" y="30" class="text">
+<tspan x="410" y="30"><tspan class="text">denilson@perez </tspan><tspan class="cc">-------------------------------------------</tspan></tspan>
+<tspan x="410" y="50"><tspan class="cc">. </tspan><tspan class="key">OS:</tspan><tspan class="cc"> .................................... </tspan><tspan class="value">Fedora Linux 44</tspan></tspan>
+<tspan x="410" y="70"><tspan class="cc">. </tspan><tspan class="key">Uptime:</tspan><tspan class="cc"> ..................... </tspan><tspan class="value">9 years, 11 months, 4 days</tspan></tspan>
+<tspan x="410" y="90"><tspan class="cc">. </tspan><tspan class="key">Host:</tspan><tspan class="cc"> ............................ </tspan><tspan class="value">Rancho Las Maravillas</tspan></tspan>
+<tspan x="410" y="110"><tspan class="cc">. </tspan><tspan class="key">Kernel:</tspan><tspan class="cc"> ........... </tspan><tspan class="value">Backend Developer (Python · Odoo 17)</tspan></tspan>
+<tspan x="410" y="130"><tspan class="cc">. </tspan><tspan class="key">Shell:</tspan><tspan class="cc"> ............................. </tspan><tspan class="value">bash · Docker · Git</tspan></tspan>
+<tspan x="410" y="150"><tspan class="cc">.</tspan></tspan>
+<tspan x="410" y="170"><tspan class="cc">. </tspan><tspan class="key">Languages.Programming:</tspan><tspan class="cc"> ... </tspan><tspan class="value">Python, PHP, JavaScript, Java</tspan></tspan>
+<tspan x="410" y="190"><tspan class="cc">. </tspan><tspan class="key">Languages.Computer:</tspan><tspan class="cc"> .......... </tspan><tspan class="value">HTML, CSS, XML, SQL, JSON</tspan></tspan>
+<tspan x="410" y="210"><tspan class="cc">. </tspan><tspan class="key">Languages.Real:</tspan><tspan class="cc"> .................. </tspan><tspan class="value">Spanish, English (B1)</tspan></tspan>
+<tspan x="410" y="230"><tspan class="cc">.</tspan></tspan>
+<tspan x="410" y="250"><tspan class="cc">. </tspan><tspan class="key">Frameworks:</tspan><tspan class="cc"> ........... </tspan><tspan class="value">Odoo 17, Angular, React, Airflow</tspan></tspan>
+<tspan x="410" y="270"><tspan class="cc">. </tspan><tspan class="key">Databases:</tspan><tspan class="cc"> ............. </tspan><tspan class="value">PostgreSQL, SQL Server, MongoDB</tspan></tspan>
+<tspan x="410" y="290"><tspan class="cc">. </tspan><tspan class="key">Goals:</tspan><tspan class="cc"> .............................. </tspan><tspan class="value">DevOps · Tech Lead</tspan></tspan>
+<tspan x="410" y="310"><tspan class="cc">.</tspan></tspan>
+<tspan x="410" y="330"><tspan class="text">- Contact </tspan><tspan class="cc">------------------------------------------------</tspan></tspan>
+<tspan x="410" y="350"><tspan class="cc">. </tspan><tspan class="key">LinkedIn:</tspan><tspan class="cc"> ....................... </tspan><tspan class="value">denilson-perez-cortina</tspan></tspan>
+<tspan x="410" y="370"><tspan class="cc">. </tspan><tspan class="key">X:</tspan><tspan class="cc"> ..................................... </tspan><tspan class="value">@DenilsonPerezC</tspan></tspan>
+<tspan x="410" y="390"><tspan class="cc">. </tspan><tspan class="key">Location:</tspan><tspan class="cc"> ......................... </tspan><tspan class="value">Xalapa, Veracruz, MX</tspan></tspan>
+<tspan x="410" y="410"><tspan class="cc">.</tspan></tspan>
+<tspan x="410" y="430"><tspan class="text">- GitHub Stats </tspan><tspan class="cc">-------------------------------------------</tspan></tspan>
+<tspan x="410" y="450"><tspan class="cc">. </tspan><tspan class="key">Repos:</tspan><tspan class="cc"> . </tspan><tspan class="value">23 {Contributed: 30}</tspan><tspan class="cc"> | </tspan><tspan class="cc"></tspan><tspan class="key">Stars:</tspan><tspan class="cc"> ............... </tspan><tspan class="value">1</tspan></tspan>
+<tspan x="410" y="470"><tspan class="cc">. </tspan><tspan class="key">Commits:</tspan><tspan class="cc"> ................ </tspan><tspan class="value">276</tspan><tspan class="cc"> | </tspan><tspan class="cc"></tspan><tspan class="key">Followers:</tspan><tspan class="cc"> ........... </tspan><tspan class="value">5</tspan></tspan>
+<tspan x="410" y="490"><tspan class="cc">. </tspan><tspan class="key">Lines of Code:</tspan><tspan class="cc"> ......... </tspan><tspan class="value">380,882</tspan><tspan class="text"> ( </tspan><tspan class="add">406,639++</tspan><tspan class="text">, </tspan><tspan class="del">25,757--</tspan><tspan class="text"> )</tspan></tspan>
+</text>
+</svg>

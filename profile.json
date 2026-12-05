@@ -1,0 +1,29 @@
+{
+  "user": "Denilson1817",
+  "title": "denilson@perez",
+  "coding_since": "2017-01-01",
+  "sections": [
+    [
+      ["OS", "Fedora Linux 44"],
+      ["Uptime", "{uptime}"],
+      ["Host", "Rancho Las Maravillas"],
+      ["Kernel", "Backend Developer (Python · Odoo 17)"],
+      ["Shell", "bash · Docker · Git"]
+    ],
+    [
+      ["Languages.Programming", "Python, PHP, JavaScript, Java"],
+      ["Languages.Computer", "HTML, CSS, XML, SQL, JSON"],
+      ["Languages.Real", "Spanish, English (B1)"]
+    ],
+    [
+      ["Frameworks", "Odoo 17, Angular, React, Airflow"],
+      ["Databases", "PostgreSQL, SQL Server, MongoDB"],
+      ["Goals", "DevOps · Tech Lead"]
+    ]
+  ],
+  "contact": [
+    ["LinkedIn", "denilson-perez-cortina"],
+    ["X", "@DenilsonPerezC"],
+    ["Location", "Xalapa, Veracruz, MX"]
+  ]
+}
