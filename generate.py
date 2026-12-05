@@ -21,8 +21,9 @@ TOKEN = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN")
 WIDTH = 58          # columnas del bloque de texto
 FONT_SIZE = 16
 LINE_HEIGHT = 20
-ART_X, TEXT_X = 15, 410
-SVG_WIDTH = 985
+CHAR_W = 9.7        # ancho de un carácter a 16px en las fuentes monoespaciadas comunes
+ART_X = 15
+GAP = 20            # separación entre el retrato y el texto
 
 THEMES = {
     "dark_mode.svg": {
@@ -202,6 +203,8 @@ def build_lines(profile, stats):
 
 def render(art, lines, theme):
     rows = max(len(art), len(lines))
+    TEXT_X = round(ART_X + max(map(len, art)) * CHAR_W + GAP)
+    SVG_WIDTH = round(TEXT_X + WIDTH * CHAR_W + ART_X)
     height = rows * LINE_HEIGHT + 30
     out = [
         f'<svg xmlns="http://www.w3.org/2000/svg" font-family="Consolas, \'DejaVu Sans Mono\', '
