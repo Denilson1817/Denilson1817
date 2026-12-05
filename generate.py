@@ -146,6 +146,7 @@ def repo_loc(name_with_owner, login):
 # ------------------------------------------------------------ composición
 
 def uptime(since):
+    """Tiempo transcurrido desde `since` (tu fecha de nacimiento): tu edad, al día."""
     start, today = date.fromisoformat(since), date.today()
     months = (today.year - start.year) * 12 + today.month - start.month
     days = today.day - start.day
@@ -180,7 +181,7 @@ def build_lines(profile, stats):
     lines = [header(profile["title"])]
     for section in profile["sections"]:
         for key, value in section:
-            lines.append(kv(key, value.replace("{uptime}", uptime(profile["coding_since"])), WIDTH))
+            lines.append(kv(key, value.replace("{uptime}", uptime(profile["birthday"])), WIDTH))
         lines.append([(".", "cc")])
 
     lines.append(header("- Contact"))

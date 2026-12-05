@@ -7,5 +7,6 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/denilson-perez-cortina/">LinkedIn</a> ·
-  <a href="https://x.com/DenilsonPerezC">X</a>
+  <a href="https://x.com/DenilsonPerezC">X</a> ·
+  <a href="mailto:denilson_peco@hotmail.com">Email</a>
 </p>
