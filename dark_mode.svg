@@ -69,7 +69,7 @@ text, tspan {white-space: pre;}
 <tspan x="467" y="430"><tspan class="cc">.</tspan></tspan>
 <tspan x="467" y="450"><tspan class="text">- GitHub Stats </tspan><tspan class="cc">-------------------------------------------</tspan></tspan>
 <tspan x="467" y="470"><tspan class="cc">. </tspan><tspan class="key">Repos:</tspan><tspan class="cc"> . </tspan><tspan class="value">23 {Contributed: 30}</tspan><tspan class="cc"> | </tspan><tspan class="cc"></tspan><tspan class="key">Stars:</tspan><tspan class="cc"> ............... </tspan><tspan class="value">1</tspan></tspan>
-<tspan x="467" y="490"><tspan class="cc">. </tspan><tspan class="key">Commits:</tspan><tspan class="cc"> ................ </tspan><tspan class="value">282</tspan><tspan class="cc"> | </tspan><tspan class="cc"></tspan><tspan class="key">Followers:</tspan><tspan class="cc"> ........... </tspan><tspan class="value">5</tspan></tspan>
-<tspan x="467" y="510"><tspan class="cc">. </tspan><tspan class="key">Lines of Code:</tspan><tspan class="cc"> ......... </tspan><tspan class="value">381,485</tspan><tspan class="text"> ( </tspan><tspan class="add">407,803++</tspan><tspan class="text">, </tspan><tspan class="del">26,318--</tspan><tspan class="text"> )</tspan></tspan>
+<tspan x="467" y="490"><tspan class="cc">. </tspan><tspan class="key">Commits:</tspan><tspan class="cc"> ................ </tspan><tspan class="value">289</tspan><tspan class="cc"> | </tspan><tspan class="cc"></tspan><tspan class="key">Followers:</tspan><tspan class="cc"> ........... </tspan><tspan class="value">5</tspan></tspan>
+<tspan x="467" y="510"><tspan class="cc">. </tspan><tspan class="key">Lines of Code:</tspan><tspan class="cc"> ......... </tspan><tspan class="value">381,490</tspan><tspan class="text"> ( </tspan><tspan class="add">407,934++</tspan><tspan class="text">, </tspan><tspan class="del">26,444--</tspan><tspan class="text"> )</tspan></tspan>
 </text>
 </svg>
