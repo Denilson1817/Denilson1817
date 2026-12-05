@@ -6,7 +6,7 @@ on:
   workflow_dispatch:       # botón "Run workflow" para lanzarlo a mano
   push:
     branches: [main]
-    paths: [generate.py, profile.json, ascii.txt]
+    paths: [generate.py, profile.json, ascii.json]
 
 permissions:
   contents: write

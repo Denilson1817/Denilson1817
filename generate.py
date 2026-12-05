@@ -29,10 +29,13 @@ THEMES = {
     "dark_mode.svg": {
         "bg": "#161b22", "text": "#c9d1d9", "key": "#ffa657", "value": "#a5d6ff",
         "add": "#3fb950", "del": "#f85149", "cc": "#616e7f",
+        "panel": "#0d1117", "art": "#c9d1d9",
     },
     "light_mode.svg": {
         "bg": "#f6f8fa", "text": "#24292f", "key": "#953800", "value": "#0a3069",
         "add": "#1a7f37", "del": "#cf222e", "cc": "#8c959f",
+        # El retrato va sobre un panel oscuro en los dos temas, como la foto original.
+        "panel": "#0d1117", "art": "#c9d1d9",
     },
 }
 
@@ -201,45 +204,81 @@ def build_lines(profile, stats):
     return lines
 
 
-def render(art, lines, theme):
-    rows = max(len(art), len(lines))
-    TEXT_X = round(ART_X + max(map(len, art)) * CHAR_W + GAP)
-    SVG_WIDTH = round(TEXT_X + WIDTH * CHAR_W + ART_X)
-    height = rows * LINE_HEIGHT + 30
+FONT_FAMILY = "Consolas, 'DejaVu Sans Mono', Menlo, 'Liberation Mono', 'Noto Sans Mono', monospace"
+
+
+def color_runs(row, colors):
+    """Agrupa caracteres seguidos del mismo color en un solo <tspan>."""
+    runs = []
+    for ch, color in zip(row, colors):
+        if runs and (ch == " " or runs[-1][1] == color):
+            runs[-1][0] += ch          # los espacios no se ven: se suman al tramo actual
+        else:
+            runs.append([ch, color])
+    return "".join(f'<tspan fill="{color}">{escape(txt)}</tspan>' for txt, color in runs)
+
+
+def render(art, colors, lines, theme):
+    text_height = len(lines) * LINE_HEIGHT
+    # El retrato se escala para ocupar exactamente la misma altura que el texto.
+    art_line = text_height / len(art)
+    art_font = art_line / 1.25
+    art_char = CHAR_W * art_font / FONT_SIZE
+    text_x = round(ART_X + max(map(len, art)) * art_char + GAP)
+    svg_width = round(text_x + WIDTH * CHAR_W + ART_X)
+    height = text_height + 30
+    top = 15                                   # borde superior de la primera fila
     out = [
-        f'<svg xmlns="http://www.w3.org/2000/svg" font-family="Consolas, \'DejaVu Sans Mono\', '
-        f'\'Courier New\', monospace" width="{SVG_WIDTH}px" height="{height}px" font-size="{FONT_SIZE}px">',
+        f'<svg xmlns="http://www.w3.org/2000/svg" font-family="{FONT_FAMILY}" '
+        f'width="{svg_width}px" height="{height}px" font-size="{FONT_SIZE}px">',
         "<style>",
-        *(f".{name} {{fill: {color};}}" for name, color in theme.items() if name != "bg"),
+        *(f".{name} {{fill: {color};}}" for name, color in theme.items() if name not in ("bg", "panel")),
         "text, tspan {white-space: pre;}",
         "</style>",
-        f'<rect width="{SVG_WIDTH}px" height="{height}px" fill="{theme["bg"]}" rx="15"/>',
-        f'<text x="{ART_X}" y="30" class="text">',
+        f'<rect width="{svg_width}px" height="{height}px" fill="{theme["bg"]}" rx="15"/>',
+        f'<rect x="{ART_X - 7}" y="8" width="{max(map(len, art)) * art_char + 14:.0f}px" '
+        f'height="{height - 16}px" fill="{theme["panel"]}" rx="10"/>',
+        f'<text x="{ART_X}" y="{top}" class="art" font-size="{art_font:.2f}px">',
     ]
     for i, row in enumerate(art):
-        out.append(f'<tspan x="{ART_X}" y="{30 + i * LINE_HEIGHT}">{escape(row)}</tspan>')
+        body = color_runs(row, colors[i]) if colors else escape(row.rstrip())
+        out.append(f'<tspan x="{ART_X}" y="{top + (i + 0.75) * art_line:.2f}">{body}</tspan>')
     out.append("</text>")
-    out.append(f'<text x="{TEXT_X}" y="30" class="text">')
+    out.append(f'<text x="{text_x}" y="30" class="text">')
     for i, segments in enumerate(lines):
         body = "".join(f'<tspan class="{cls}">{escape(txt)}</tspan>' for txt, cls in segments)
-        out.append(f'<tspan x="{TEXT_X}" y="{30 + i * LINE_HEIGHT}">{body}</tspan>')
+        out.append(f'<tspan x="{text_x}" y="{top + (i + 0.75) * LINE_HEIGHT:.0f}">{body}</tspan>')
     out.append("</text>")
     out.append("</svg>")
     return "\n".join(out) + "\n"
 
 
 def main():
+    import argparse
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--cached", action="store_true",
+                        help="reutiliza las estadísticas de la última ejecución (solo para pruebas locales)")
+    args = parser.parse_args()
+
     with open(os.path.join(HERE, "profile.json"), encoding="utf-8") as f:
         profile = json.load(f)
-    with open(os.path.join(HERE, "ascii.txt"), encoding="utf-8") as f:
-        art = f.read().rstrip("\n").split("\n")
+    with open(os.path.join(HERE, "ascii.json"), encoding="utf-8") as f:
+        art = json.load(f)
 
-    stats = fetch_stats(profile["user"])
+    cache = os.path.join(HERE, ".stats-cache.json")
+    if args.cached and os.path.exists(cache):
+        with open(cache, encoding="utf-8") as f:
+            stats = json.load(f)
+    else:
+        stats = fetch_stats(profile["user"])
+        with open(cache, "w", encoding="utf-8") as f:
+            json.dump(stats, f)
     print(json.dumps(stats, indent=2))
+
     lines = build_lines(profile, stats)
     for filename, theme in THEMES.items():
         with open(os.path.join(HERE, filename), "w", encoding="utf-8") as f:
-            f.write(render(art, lines, theme))
+            f.write(render(art["lines"], art.get("colors"), lines, theme))
         print(f"escrito {filename}")
 
 
