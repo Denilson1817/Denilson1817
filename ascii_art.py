@@ -2,7 +2,7 @@
 
 Uso:
     python ascii_art.py foto.png                     # escribe ascii.txt
-    python ascii_art.py foto_recortada.png -w 44     # la del perfil
+    python ascii_art.py foto_git_recortada.png -w 40 -e 0.9 -b 2 -l 5   # la del perfil
 
 Requiere Pillow (pip install pillow). Solo se ejecuta en local: el
 resultado (ascii.txt) se sube al repo y el workflow lo reutiliza.
@@ -19,7 +19,7 @@ import argparse
 from PIL import Image, ImageFilter, ImageOps
 
 # Del carácter más denso al más vacío.
-RAMP = "@#%*+=-:. "
+RAMP = "@%#*+=-:. "
 
 
 def convert(path, width=44, normal=False, contrast=2, equalize=0.7, blur=1.0, levels=9):
