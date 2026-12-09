@@ -48,7 +48,7 @@ text, tspan {white-space: pre;}
 <text x="467" y="30" class="text">
 <tspan x="467" y="30"><tspan class="text">denilson@perez </tspan><tspan class="cc">-------------------------------------------</tspan></tspan>
 <tspan x="467" y="50"><tspan class="cc">. </tspan><tspan class="key">OS:</tspan><tspan class="cc"> .................................... </tspan><tspan class="value">Fedora Linux 44</tspan></tspan>
-<tspan x="467" y="70"><tspan class="cc">. </tspan><tspan class="key">Uptime:</tspan><tspan class="cc"> .................... </tspan><tspan class="value">25 years, 3 months, 11 days</tspan></tspan>
+<tspan x="467" y="70"><tspan class="cc">. </tspan><tspan class="key">Uptime:</tspan><tspan class="cc"> .................... </tspan><tspan class="value">25 years, 3 months, 12 days</tspan></tspan>
 <tspan x="467" y="90"><tspan class="cc">. </tspan><tspan class="key">Host:</tspan><tspan class="cc"> ............................ </tspan><tspan class="value">Rancho Las Maravillas</tspan></tspan>
 <tspan x="467" y="110"><tspan class="cc">. </tspan><tspan class="key">Kernel:</tspan><tspan class="cc"> ........... </tspan><tspan class="value">Backend Developer (Python · Odoo 17)</tspan></tspan>
 <tspan x="467" y="130"><tspan class="cc">. </tspan><tspan class="key">Shell:</tspan><tspan class="cc"> ............................. </tspan><tspan class="value">bash · Docker · Git</tspan></tspan>
